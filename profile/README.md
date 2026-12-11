@@ -5,7 +5,7 @@
 
 Our work aims to understand the fundamental mechanisms governing chromosome structure and genetic stability in eukaryotes. We study a remarkable process of genome editing that occurs during development in the unicellular eukaryote _Paramecium_.
 
-🌐 Lab webpage (https://www.ijm.fr/research-topics/duharcourt-lab-va/?lang=en)
+🌐 [Lab webpage](https://www.ijm.fr/research-topics/duharcourt-lab-va/?lang=en)
 
 ---
 
