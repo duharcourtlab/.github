@@ -17,7 +17,7 @@ Each paper has its own repository, with the code needed to reproduce the analyse
 
 
 
-### A H3K27me3 reader complex couples H3K27me3 accumulation to nascent transcription of transposable elements in Paramecium
+### A H3K27me3 reader complex couples H3K27me3 accumulation to nascent transcription of transposable elements in <i>Paramecium</i>
 Thomas Balan, Ambre Petitalot, Julien Richard Albert, Louise Abbou, Guillaume Chevreux, Bassem Al‑Sady, Bihter Özdemir Aygenli, Till Bartke, Raphaël Margueron & Sandra Duharcourt · *Genome Biology* (2026) · [doi:10.1186/s13059-026-04045-7](https://doi.org/10.1186/s13059-026-04045-7)
 
 We found a unique association between Polycomb-associated H3K27me3 readers and transcription during programmed genome elimination. 
@@ -32,7 +32,7 @@ We found a unique association between Polycomb-associated H3K27me3 readers and t
 
 <br><br>
 
-### The PIWI-interacting protein Gtsf1 controls the selective degradation of small RNAs in Paramecium
+### The PIWI-interacting protein Gtsf1 controls the selective degradation of small RNAs in <i>Paramecium</i>
 Olivia Charmant, Julita Gruchota, Olivier Arnaiz, Katarzyna P. Nowak, Nicolas Moisan, Coralie Zangarelli, Mireille Bétermier, Anna Anielska-Mazur, Véronique Legros, Guillaume Chevreux, Jacek K. Nowak & Sandra Duharcourt · *Nucleid Acids Research* (2024) · [doi:10.1093/nar/gkae1055](https://doi.org/10.1093/nar/gkae1055)
 
 Identification and characterisation of Gtsf1, a key genome elimination factor that plays an important role in scnRNA selection.
