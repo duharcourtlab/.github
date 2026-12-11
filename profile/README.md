@@ -23,11 +23,11 @@ We found a unique association between Polycomb-associated H3K27me3 readers and t
 
 | | |
 |---|---|
-| 💻 Code | `Sleepy_paper`(https://github.com/ThomasBalan/Sleepy_paper/tree/v1) |
-| 🧬 Sequencing data | ENA PRJEB 106600 (https://www.ebi.ac.uk/ena/browser/view/PRJEB106600) |
-| 📦 Archived release | 10.5281/zenodo.18860375 (https://doi.org/10.5281/zenodo.18860375) |
-| 🧬 Mass-spec data | PXD065449 (https://www.ebi.ac.uk/pride/archive/projects/PXD065449) |
-| 🔬 Confocal images | S-BIAD3020 (https://www.ebi.ac.uk/biostudies/bioimages/studies/S-BIAD3020) |
+| 💻 Code | [`Sleepy_paper`](https://github.com/ThomasBalan/Sleepy_paper/tree/v1) |
+| 🧬 Sequencing data | [ENA PRJEB106600](https://www.ebi.ac.uk/ena/browser/view/PRJEB106600) |
+| 🧬 Mass-spec data | [PXD065449](https://www.ebi.ac.uk/pride/archive/projects/PXD065449) |
+| 🔬 Confocal images | [S-BIAD3020](https://www.ebi.ac.uk/biostudies/bioimages/studies/S-BIAD3020) |
+| 📦 Archived release | [10.5281/zenodo.18860375](https://doi.org/10.5281/zenodo.18860375) |
 
 
 
@@ -38,26 +38,13 @@ Identification and characterisation of Gtsf1, a key genome elimination factor th
 
 | | |
 |---|---|
-| 🧬 Sequencing data | ENA PRJEB65919(https://www.ebi.ac.uk/ena/browser/view/PRJEB65919) |
-| 🧬 Sequencing data | ENA PRJEB80873(https://www.ebi.ac.uk/ena/browser/view/PRJEB80873) |
-| 🧬 Protein data | PRIDE PXD045266(http://www.ebi.ac.uk/pride/archive/projects/PXD045266) |
-| 🧬 Protein data | PRIDE PXD045214(http://www.ebi.ac.uk/pride/archive/projects/PXD045214) |
-| 📦 Archived release | 10.5281/zenodo.10706877(https://doi.org/10.5281/zenodo.13919430) |
+| 🧬 Sequencing data | [ENA PRJEB65919](https://www.ebi.ac.uk/ena/browser/view/PRJEB65919) |
+| 🧬 Sequencing data | [ENA PRJEB80873](https://www.ebi.ac.uk/ena/browser/view/PRJEB80873) |
+| 🧬 Protein data | [PRIDE PXD045266](http://www.ebi.ac.uk/pride/archive/projects/PXD045266) |
+| 🧬 Protein data | [PRIDE PXD045214](http://www.ebi.ac.uk/pride/archive/projects/PXD045214) |
+| 📦 Archived release | [10.5281/zenodo.10706877](https://doi.org/10.5281/zenodo.13919430) |
 
 
-
-
-
-### [Paper title]
-[Author A, Author B, … & Author Z] · *[Journal]* ([Year]) · [doi:10.xxxx/xxxxx](https://doi.org/10.xxxx/xxxxx)
-
-[One-sentence plain-language summary of the main finding.]
-
-| | |
-|---|---|
-| 💻 Code | [`[repo-name]`](https://github.com/[org]/[repo-name]) |
-| 🧬 Sequencing data | ENA [PRJEBxxxxx](https://www.ebi.ac.uk/ena/browser/view/PRJEBxxxxx) |
-| 📦 Archived release | [Zenodo DOI](https://doi.org/10.5281/zenodo.xxxxxxx) |
 
 
 
