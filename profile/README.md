@@ -73,5 +73,5 @@ Identification and characterisation of Gtsf1, a key genome elimination factor th
 
 <!-- Optional: reusable tools or pipelines that aren't tied to a single paper. Delete this section if you don't need it. -->
 
-- [`ParTIEs`](https://github.com/[org]/[tool-name]](https://github.com/oarnaiz/ParTIES): Developed by Olivier Arnaiz in the Bétermier lab (I2BC), ParTIES quantifies the extent of DNA elimination genome-wide.
+- [`ParTIEs`](https://github.com/oarnaiz/ParTIES): Developed by Olivier Arnaiz in the Bétermier lab (I2BC), ParTIES quantifies the extent of DNA elimination genome-wide.
 
