@@ -12,6 +12,7 @@ Our work aims to understand the fundamental mechanisms governing chromosome stru
 ## 📄 Code & data accompanying our publications
 
 Each paper has its own repository, with the code needed to reproduce the analyses and figures. At least we aim to. 
+
 <br><br>
 
 
@@ -28,8 +29,8 @@ We found a unique association between Polycomb-associated H3K27me3 readers and t
 | 🧬 Mass-spec data | [PXD065449](https://www.ebi.ac.uk/pride/archive/projects/PXD065449) |
 | 🔬 Confocal images | [S-BIAD3020](https://www.ebi.ac.uk/biostudies/bioimages/studies/S-BIAD3020) |
 | 📦 Archived release | [10.5281/zenodo.18860375](https://doi.org/10.5281/zenodo.18860375) |
-<br><br>
 
+<br><br>
 
 ### The PIWI-interacting protein Gtsf1 controls the selective degradation of small RNAs in Paramecium
 Olivia Charmant, Julita Gruchota, Olivier Arnaiz, Katarzyna P. Nowak, Nicolas Moisan, Coralie Zangarelli, Mireille Bétermier, Anna Anielska-Mazur, Véronique Legros, Guillaume Chevreux, Jacek K. Nowak & Sandra Duharcourt · *Nucleid Acids Research* (2024) · [doi:10.1093/nar/gkae1055](https://doi.org/10.1093/nar/gkae1055)
@@ -43,6 +44,7 @@ Identification and characterisation of Gtsf1, a key genome elimination factor th
 | 🧬 Protein data | [PRIDE PXD045266](http://www.ebi.ac.uk/pride/archive/projects/PXD045266) |
 | 🧬 Protein data | [PRIDE PXD045214](http://www.ebi.ac.uk/pride/archive/projects/PXD045214) |
 | 📦 Archived release | [10.5281/zenodo.10706877](https://doi.org/10.5281/zenodo.13919430) |
+
 <br><br>
 
 
